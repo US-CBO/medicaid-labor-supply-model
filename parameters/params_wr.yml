@@ -1,0 +1,26 @@
+fields:
+  export_file:
+    description: Name of output CSV file for this population's results.
+    type: string
+  export_label:
+    description: >
+      Human-readable label describing the analyzed population. Used in the output CSV header
+      and to select the appropriate earnings/number-affected inputs in export_results.py.
+    type: string
+    permitted_values: ["Parents", "Childless adults"]
+  family_adj:
+    description: >
+      Whether to apply the family-composition (parents vs. ABAWDs) elasticity adjustment
+      when estimating the work requirement response. Set to True for parents, False for ABAWDs.
+    type: boolean
+    permitted_values: [true, false]
+
+params:
+  parents:
+    export_file: mdcd_wr_estimates_parents.csv
+    export_label: Parents
+    family_adj: true  # YAML boolean; will load as Python True
+  abawds:
+    export_file: mdcd_wr_estimates_ABAWDs.csv
+    export_label: Childless adults
+    family_adj: false  # YAML boolean; will load as Python False

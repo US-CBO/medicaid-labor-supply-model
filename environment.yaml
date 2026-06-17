@@ -1,0 +1,12 @@
+name: CBO-Medicaid-Labor-Supply
+channels: 
+    - defaults
+dependencies:
+    - python==3.12.7
+    - pandas==2.2.2
+    - numpy==1.26.4
+    - requests==2.32.3
+    - openpyxl==3.1.5
+    - beautifulsoup4==4.12.3
+    - ipykernel==6.28.0
+    - pyyaml==6.0.2

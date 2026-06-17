@@ -1,0 +1,19 @@
+fields:
+  years:
+    description: Estimated number of childless adults subject to (and not exempt from)
+      a Medicaid work requirement for able-bodied, non-elderly adults without dependents,
+      by year, in millions. Includes adults not complying with the requirement and adults already
+      meeting the requirement through work (as opposed to training, job search, etc.).
+      Estimates based on CBO's January 2025 baseline projections of Medicaid enrollment.
+    type: number
+params:
+  '2025': 0
+  '2026': 0
+  '2027': 2.6
+  '2028': 4.0
+  '2029': 7.3
+  '2030': 8.2
+  '2031': 8.2
+  '2032': 8.3
+  '2033': 8.4
+  '2034': 8.5

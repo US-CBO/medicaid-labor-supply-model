@@ -1,0 +1,20 @@
+fields:
+  years:
+    description: Estimated number of parents subject to (and not exempt from) a Medicaid
+      work requirement for able-bodied, non-elderly adults with dependents age 14
+      or older, by year, in millions. Includes adults not complying with the requirement and adults
+      already meeting the requirement through work (as opposed to training, job search,
+      etc.). Estimates based on CBO's January 2025 baseline projections of Medicaid
+      enrollment. Does not account for other policy changes over the period.
+    type: number
+params:
+  '2025': 0
+  '2026': 0
+  '2027': 0.5
+  '2028': 0.7
+  '2029': 1.3
+  '2030': 1.5
+  '2031': 1.5
+  '2032': 1.5
+  '2033': 1.5
+  '2034': 1.5

@@ -1,0 +1,15 @@
+fields:
+  shr_with_kids:
+    description: Share of HIUs with children by Medicaid eligibility pathway. Used
+      to weight family-composition elasticity adjustments for non-work-requirement
+      policies.
+    type: number
+    units: percent (decimal)
+    permitted_values:
+      min: 0
+      max: 1
+params:
+  Adults NE: 0.2626975502312372
+  Adults PE: 0.52681797196335
+  Disabled: 0.1522349396104334
+  Children: 1.0

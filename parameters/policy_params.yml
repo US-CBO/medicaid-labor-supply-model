@@ -1,0 +1,38 @@
+# current_law = current Medicaid rules
+# work_requirements = counterfactual policy scenario with work requirements
+# end_eligibility = counterfactual policy scenario with eligibility ending for non-work requirement reasons
+
+fields:
+  elig_fpl_max:
+    description: Maximum income threshold for Medicaid eligibility, expressed as a share of FPL.
+    type: number
+    units: ratio of FPL (e.g., 1.38 for 138% FPL)
+    permitted_values:
+      min: 0
+      exclusive_min: true
+
+  mthly_hrs_req:
+    description: Monthly hours of work required to maintain Medicaid eligibility. Set to 0 if no work requirement applies.
+    type: number
+    units: hours per month
+    permitted_values:
+      min: 0
+
+  kids_keep:
+    description: Whether children retain Medicaid eligibility when parents lose it for non-income-based reasons (e.g., failing a work requirement).
+    type: boolean
+    permitted_values: [true, false]
+
+params:
+  current_law:
+    elig_fpl_max: 1.38
+    mthly_hrs_req: 0
+    kids_keep: false
+  end_eligibility:
+    elig_fpl_max: 1.38
+    mthly_hrs_req: 0
+    kids_keep: false
+  work_requirements:
+    elig_fpl_max: 1.38
+    mthly_hrs_req: 80
+    kids_keep: true

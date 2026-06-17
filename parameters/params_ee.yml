@@ -1,0 +1,8 @@
+fields:
+  export_file:
+    description: Name of output CSV file for this policy's results.
+    type: string
+    notes: File name only; no directory prefix needed.
+
+params:
+  export_file: mdcd_ee_estimates.csv

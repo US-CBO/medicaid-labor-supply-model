@@ -1,0 +1,52 @@
+fields:
+  years:
+    description: Estimated number of HIUs affected by Medicaid coverage changes
+      due to policy changes (other than work requirements) in the 2025 Reconciliation Act,
+      in millions, by year and Medicaid eligibility type. Estimates based on CBO's 
+      January 2025 baseline projections of Medicaid enrollment. 
+    type: number
+params:
+  Adults NE:
+    '2025': 0
+    '2026': -0.5
+    '2027': -1.2
+    '2028': -1.5
+    '2029': -1.7
+    '2030': -2
+    '2031': -2.3
+    '2032': -2.5
+    '2033': -2.6
+    '2034': -2.9
+  Adults PE:
+    '2025': 0
+    '2026': -0.1
+    '2027': -0.2
+    '2028': -0.3
+    '2029': -0.3
+    '2030': -0.3
+    '2031': -0.4
+    '2032': -0.3
+    '2033': -0.3
+    '2034': -0.4
+  Children:
+    '2025': 0
+    '2026': -0.1
+    '2027': -0.1
+    '2028': -0.2
+    '2029': -0.2
+    '2030': -0.2
+    '2031': -0.2
+    '2032': -0.2
+    '2033': -0.2
+    '2034': -0.2
+  Disabled:
+    '2025': 0
+    '2026': -0.1
+    '2027': -0.3
+    '2028': -0.4
+    '2029': -0.4
+    '2030': -0.4
+    '2031': -0.4
+    '2032': -0.4
+    '2033': -0.4
+    '2034': -0.4

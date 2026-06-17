@@ -1,0 +1,16 @@
+fields:
+  years:
+    description: Annual average earnings per adult for childless adult who would be subject to work requirements.
+    type: number
+    units: dollars
+params:
+  '2025': 0
+  '2026': 0
+  '2027': 17248
+  '2028': 17946
+  '2029': 18664
+  '2030': 20026
+  '2031': 20582
+  '2032': 21224
+  '2033': 22032
+  '2034': 22751

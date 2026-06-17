@@ -1,0 +1,14 @@
+fields:
+  dollar_value_mdcd:
+    description: >
+      Dollar value of Medicaid benefits by eligibility pathway. Used in 
+      the income- and substitution-channel calculations.
+    type: number
+    units: dollars (annual, per enrollee)
+    permitted_values: {min: 0, exclusive_min: true}
+
+params:
+  Disabled: 12517
+  Children: 1581
+  Adults PE: 2208
+  Adults NE: 3895

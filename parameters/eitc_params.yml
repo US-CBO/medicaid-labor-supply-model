@@ -1,0 +1,66 @@
+# Configuration file for EITC parameters used in the labor supply response calculations.
+# Source: IRS / USC Title 26 Section 32, Tax Year 2024.
+
+fields:
+  Phase-in:
+    description: Rate at which EITC increases with earnings.
+    type: number
+    units: percent (decimal)
+    permitted_values: {min: 0}
+    source: USC 26 Section 32
+  Phase-out:
+    description: Rate at which EITC decreases with earnings above the phase-out start.
+    type: number
+    units: percent (decimal)
+    permitted_values: {min: 0}
+    source: USC 26 Section 32
+  Max credit:
+    description: Maximum annual EITC benefit amount.
+    type: number
+    units: dollars
+    permitted_values: {min: 0, exclusive_min: true}
+    source: IRS EITC tables, IRS Revenue Procedure TY 2024
+  Start phase-out:
+    description: Annual earnings level at which the EITC begins to phase out.
+    type: number
+    units: dollars
+    permitted_values: {min: 0, exclusive_min: true}
+    source: IRS Revenue Procedure TY 2024
+
+params:
+  Phase-in:
+    "1 adults, 0 kids": 0.0765
+    "1 adults, 1 kids": 0.34
+    "1 adults, 2 kids": 0.40
+    "1 adults, 3 kids": 0.45
+    "2 adults, 0 kids": 0.0765
+    "2 adults, 1 kids": 0.34
+    "2 adults, 2 kids": 0.40
+    "2 adults, 3 kids": 0.45
+  Phase-out:
+    "1 adults, 0 kids": 0.0765
+    "1 adults, 1 kids": 0.1598
+    "1 adults, 2 kids": 0.2106
+    "1 adults, 3 kids": 0.2106
+    "2 adults, 0 kids": 0.0765
+    "2 adults, 1 kids": 0.1598
+    "2 adults, 2 kids": 0.2106
+    "2 adults, 3 kids": 0.2106
+  Max credit:
+    "1 adults, 0 kids": 632
+    "1 adults, 1 kids": 4213
+    "1 adults, 2 kids": 6960
+    "1 adults, 3 kids": 7830
+    "2 adults, 0 kids": 632
+    "2 adults, 1 kids": 4213
+    "2 adults, 2 kids": 6960
+    "2 adults, 3 kids": 7830
+  Start phase-out:
+    "1 adults, 0 kids": 10330
+    "1 adults, 1 kids": 22720
+    "1 adults, 2 kids": 22720
+    "1 adults, 3 kids": 22720
+    "2 adults, 0 kids": 17250
+    "2 adults, 1 kids": 29640
+    "2 adults, 2 kids": 29640
+    "2 adults, 3 kids": 29640

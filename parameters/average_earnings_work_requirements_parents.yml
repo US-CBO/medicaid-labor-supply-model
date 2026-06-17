@@ -1,0 +1,16 @@
+fields:
+  years:
+    description: Annual average earnings per adult for parents who would be subject to work requirements.
+    type: number
+    units: dollars
+params:
+  '2025': 0
+  '2026': 0
+  '2027': 26225
+  '2028': 26904
+  '2029': 27523
+  '2030': 28235
+  '2031': 28915
+  '2032': 29726
+  '2033': 30757
+  '2034': 31654

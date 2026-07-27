@@ -6,7 +6,13 @@ This file describes the microdata inputs used in CBO's Medicaid labor supply mod
 
 ## Source and Sample
 
-All samples are drawn from the 2022-2024 outgoing rotation groups of the [Current Population Survey (CPS) Annual Social and Economic Supplements (ASEC)](https://www.census.gov/data/datasets/time-series/demo/cps/cps-asec.html), limited to adults ages 19 to 64. The data are downloaded from [IPUMS CPS](https://cps.ipums.org/cps/), with the underlying source data provided by the United States Census Bureau and the Bureau of Labor Statistics. 
+All samples are drawn from the 2022-2024 outgoing rotation groups of the [Current Population Survey (CPS) Annual Social and Economic Supplements (ASEC)](https://www.census.gov/data/datasets/time-series/demo/cps/cps-asec.html), limited to adults ages 19 to 64. The data are downloaded from IPUMS CPS, with the underlying source data provided by the United States Census Bureau and the Bureau of Labor Statistics. 
+
+The microdata used in this analysis are a subsample of the IPUMS CPS data available from [cps.ipums.org](https://cps.ipums.org/cps/):
+
+Sarah Flood, Miriam King, Renae Rodgers, Steven Ruggles, J. Robert Warren, Daniel Backman, Etienne Breton, Grace Cooper, Julia A. Rivera Drew, Stephanie Richards, David Van Riper, and Kari C. Williams. IPUMS CPS: Version 13.0 [dataset]. Minneapolis, MN: IPUMS, 2025. [https://doi.org/10.18128/D030.V13.0](https://doi.org/10.18128/D030.V13.0). 
+
+The attached data file is intended only for replication purposes. Individuals are not to redistribute the data without permission. Contact ipums@umn.edu for redistribution requests. For all other uses of these data, please access data directly via cps.ipums.org. 
 
 ## Variable Descriptions
 

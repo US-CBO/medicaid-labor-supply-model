@@ -121,6 +121,13 @@ Work requirement policies, also known as community engagement policies, requires
 
 CBO's Medicaid Labor Supply Model was developed by CBO analysts Justin Falk, Lea Bart, and Shannon Mok. Xiaotong Niu, Kevin Perese, and Julie Topoleski reviewed the code for this project.
 
+The microdata used in this analysis are a subsample of the IPUMS CPS data available from [cps.ipums.org](https://cps.ipums.org/cps/):
+
+Sarah Flood, Miriam King, Renae Rodgers, Steven Ruggles, J. Robert Warren, Daniel Backman, Etienne Breton, Grace Cooper, Julia A. Rivera Drew, Stephanie Richards, David Van Riper, and Kari C. Williams. IPUMS CPS: Version 13.0 [dataset]. Minneapolis, MN: IPUMS, 2025. [https://doi.org/10.18128/D030.V13.0](https://doi.org/10.18128/D030.V13.0). 
+
+The attached data file is intended only for replication purposes. Individuals are not to redistribute the data without permission. Contact ipums@umn.edu for redistribution requests. For all other uses of these data, please access data directly via cps.ipums.org. 
+
+
 ## Contact 
 
 For questions regarding the data, model, or documentation, contact CBO's Office of Communications at communications@cbo.gov. CBO will respond to inquiries as its workload permits.

@@ -1,9 +1,9 @@
 # Time conversions used throughout income and hours calculations.
 
 # Time conversions  
-WEEKS_PER_MONTH = 4
 MONTHS_PER_YEAR = 12
 WEEKS_IN_YEAR = 52
+WEEKS_PER_MONTH = WEEKS_IN_YEAR / MONTHS_PER_YEAR  # 4.33, consistent with the annual conversions
 
 # Output columns returned from dhoursworked_calc (work_reseponse.py).
 # Includes both channels, all four income scenarios, eligibility indicators,

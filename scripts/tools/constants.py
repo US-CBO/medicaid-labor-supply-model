@@ -1,7 +1,7 @@
 # Time conversions used throughout income and hours calculations.
 
 # Time conversions  
-WEEKS_PER_MONTH = 4
+WEEKS_PER_MONTH = 52/12
 MONTHS_PER_YEAR = 12
 WEEKS_IN_YEAR = 52
 
